@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "contracts/aggregator-router",
+    "contracts/dca-vault",
+]
+resolver = "2"
